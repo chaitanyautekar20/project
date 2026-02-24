@@ -1,0 +1,17 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 12px;
+}
+button {
+  background: #38bdf8;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
